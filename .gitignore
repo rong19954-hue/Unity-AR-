@@ -1,0 +1,33 @@
+# Go
+backend/data/
+backend/*.exe
+
+# React
+admin/node_modules/
+admin/dist/
+admin/.env
+*.tsbuildinfo
+admin/vite.config.js
+admin/vite.config.d.ts
+
+# Unity
+unity/[Ll]ibrary/
+unity/[Tt]emp/
+unity/[Oo]bj/
+unity/[Bb]uild/
+unity/[Bb]uilds/
+unity/[Ll]ogs/
+unity/[Uu]ser[Ss]ettings/
+unity/MemoryCaptures/
+unity/Recordings/
+*.csproj
+*.sln
+*.user
+*.apk
+*.aab
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
